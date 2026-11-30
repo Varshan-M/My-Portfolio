@@ -16,28 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 3. Crosshair Cursor & THWIP Click Burst
-  const cursor = document.querySelector(".cursor");
-  if (cursor && window.matchMedia("(pointer: fine)").matches) {
-    window.addEventListener("mousemove", (e) => {
-      cursor.style.left = `${e.clientX}px`;
-      cursor.style.top = `${e.clientY}px`;
-    });
-  }
-
-  const sfxWords = ["THWIP!", "SHIP IT!", "DEPLOY!", "ZAP!", "BOOM!"];
-  document.addEventListener("click", (e) => {
-    if (e.target.closest("input, textarea, select")) return;
-    const el = document.createElement("span");
-    el.className = "thwip";
-    el.textContent = sfxWords[Math.floor(Math.random() * sfxWords.length)];
-    el.style.left = `${e.clientX}px`;
-    el.style.top = `${e.clientY}px`;
-    document.body.appendChild(el);
-    setTimeout(() => el.remove(), 650);
-  });
-
-  // 4. Render Universe Cards on index.html
+  // 3. Render Universe Cards on index.html
   const grid = document.getElementById("universe-grid");
   if (grid && Array.isArray(window.PORTFOLIO_PROJECTS)) {
     grid.innerHTML = window.PORTFOLIO_PROJECTS.map(

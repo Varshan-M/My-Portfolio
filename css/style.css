@@ -120,69 +120,6 @@ img {
   to { transform: rotate(360deg); }
 }
 
-/* Custom Crosshair Cursor */
-.cursor {
-  position: fixed;
-  width: 40px;
-  height: 40px;
-  border: 1.5px solid var(--paper);
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 950;
-  transform: translate(-50%, -50%);
-  mix-blend-mode: difference;
-  transition: width 0.2s, height 0.2s, border-color 0.2s;
-  display: none;
-}
-
-.cursor::before,
-.cursor::after {
-  content: "";
-  position: absolute;
-  background: var(--paper);
-}
-
-.cursor::before {
-  width: 1px;
-  height: 12px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.cursor::after {
-  width: 12px;
-  height: 1px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-@media (pointer: fine) {
-  .cursor {
-    display: block;
-  }
-}
-
-.thwip {
-  position: fixed;
-  pointer-events: none;
-  z-index: 960;
-  font-family: var(--sfx);
-  font-size: 24px;
-  letter-spacing: 0.06em;
-  color: var(--yellow);
-  text-shadow: 2px 2px 0 var(--red), -1px -1px 0 var(--ink);
-  transform: translate(-50%, -50%) rotate(-8deg);
-  animation: thwipPop 0.65s ease-out forwards;
-}
-
-@keyframes thwipPop {
-  0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6) rotate(-12deg); }
-  50% { opacity: 1; transform: translate(-50%, -85%) scale(1.15) rotate(6deg); }
-  100% { opacity: 0; transform: translate(-50%, -130%) scale(0.95) rotate(-4deg); }
-}
-
 /* Halftone & Scanlines */
 .halftone {
   background-image: radial-gradient(circle, currentColor 1.2px, transparent 1.6px);
@@ -624,26 +561,6 @@ img {
   92% { translate: -10px 3px; }
   94% { translate: 8px -2px; }
   96% { translate: -3px 0; }
-}
-
-/* outlined name on top of the portrait for depth */
-.hero-name-over {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: clamp(110px, 16.5vh, 170px);
-  z-index: 2;
-  pointer-events: none;
-  text-align: center;
-  white-space: nowrap;
-  font-family: var(--display);
-  text-transform: uppercase;
-  line-height: 0.82;
-  letter-spacing: -0.01em;
-  font-size: clamp(84px, 17.5vw, 330px);
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(255, 233, 255, 0.16);
-  will-change: transform;
 }
 
 /* the portrait */
