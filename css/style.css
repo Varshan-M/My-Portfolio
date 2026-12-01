@@ -1165,15 +1165,44 @@ img {
 }
 
 .meter {
-  height: 10px;
+  height: 12px;
   background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 31, 61, 0.25);
   position: relative;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .meter-fill {
+  position: relative;
   height: 100%;
+  width: 0%;
   background: repeating-linear-gradient(90deg, var(--red) 0 8px, transparent 8px 10px);
+  box-shadow: 0 0 12px rgba(255, 31, 61, 0.45);
+  animation: spiderLoad 16s linear infinite;
+}
+
+.meter-fill::after {
+  content: "";
+  position: absolute;
+  right: -9px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%) rotate(90deg);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffe14a' stroke='%2307030f' stroke-width='1.2'%3E%3Cellipse cx='12' cy='13' rx='3.2' ry='4.5'/%3E%3Ccircle cx='12' cy='7' r='2.2'/%3E%3Cpath fill='none' stroke='%23ffe14a' stroke-width='1.6' stroke-linecap='round' d='M9 9L4 5M9 11L3 11M9 13L4 17M9 15L6 20M15 9L20 5M15 11L21 11M15 13L20 17M15 15L18 20'/%3E%3C/svg%3E") center / contain no-repeat;
+  filter: drop-shadow(0 0 6px var(--red));
+  animation: spiderWalk 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes spiderLoad {
+  0% { width: 0%; }
+  80%, 94% { width: var(--level, 90%); }
+  100% { width: 0%; }
+}
+
+@keyframes spiderWalk {
+  0% { transform: translateY(-50%) rotate(82deg); }
+  100% { transform: translateY(-50%) rotate(98deg); }
 }
 
 /* CTA Banner */

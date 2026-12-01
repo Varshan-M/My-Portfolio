@@ -21,7 +21,7 @@ window.PORTFOLIO_PROJECTS = [
     id: "02",
     earth: "EARTH-02",
     category: "AI Personal Finance",
-    title: "ArthAI",
+    title: "ARTH AI",
     subtitle: "AI-Powered Personal Finance Management Platform",
     event: "18-Hour Hackathon",
     short: "Voice-enabled personal finance platform with speech-to-text, NLP expense categorization, financial health scoring, and English & Tamil multilingual support.",
@@ -36,8 +36,23 @@ window.PORTFOLIO_PROJECTS = [
   {
     id: "03",
     earth: "EARTH-03",
+    category: "AI Community Tech",
+    title: "KARAM",
+    subtitle: "AI Community Assistance & Volunteer Platform",
+    event: "Applied AI Mobile App",
+    short: "AI-driven community assistance and volunteer coordination mobile app built with Flutter and Firebase for real-time messaging and rapid aid matching.",
+    stack: ["Flutter", "Firebase", "Firestore", "AI/ML"],
+    github: "https://github.com/Varshan-M",
+    highlights: [
+      "Built an AI-driven community assistance and volunteer coordination mobile application using Flutter.",
+      "Integrated Firebase to architect a robust backend, enabling reliable, real-time messaging and seamless communication between volunteers and those in need."
+    ]
+  },
+  {
+    id: "04",
+    earth: "EARTH-04",
     category: "Search Ranking & ML",
-    title: "FlyRank Capstone",
+    title: "FLYRANK",
     subtitle: "Google Search Ranking & Discoverability + 29 ML Modules",
     event: "FlyRank AI Internship (Jul–Sep 2026)",
     short: "Culminating ML capstone on search ranking and discoverability alongside 29 practical assignments in data wrangling, embeddings, clustering, and intent modeling.",
@@ -50,27 +65,10 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
-    id: "04",
-    earth: "EARTH-04",
-    category: "Web3 & Microservices",
-    title: "Blockchain Voting",
-    subtitle: "Containerized Decentralized Voting & Explorer",
-    event: "Deep Tech Engineering",
-    short: "Multi-tier microservices voting system orchestrated via Docker Compose with React, Node.js, Solidity smart contracts, Ethers.js, and a custom Blockchain Explorer.",
-    stack: ["Docker", "Solidity", "Node.js", "React", "Ethers.js", "Ganache"],
-    github: "https://github.com/Varshan-M",
-    highlights: [
-      "Architected a multi-tier microservices environment utilizing Docker Compose to orchestrate a React frontend, a Node.js API, and a private Ethereum node.",
-      "Engineered an immutable ledger integrating Ethers.js to sign and broadcast transactions in real-time, generating unique, verifiable hashes for every vote.",
-      "Developed a custom Blockchain Explorer to monitor ledger activity and display real-time block confirmations with precise timestamps.",
-      "Streamlined the development lifecycle with single-command full-stack deployment."
-    ]
-  },
-  {
     id: "05",
     earth: "EARTH-05",
     category: "AI Sustainability",
-    title: "Enviromate",
+    title: "ENVIROMATE",
     subtitle: "AI Sustainability Companion & Smart Waste Classifier",
     event: "HackXtreme'25 National Hackathon",
     short: "24-hour national hackathon app featuring a Python smart-bin waste classifier, electricity & grocery bill eco-impact analysis, and gamified habit coaching.",
@@ -85,23 +83,8 @@ window.PORTFOLIO_PROJECTS = [
   {
     id: "06",
     earth: "EARTH-06",
-    category: "AI Community Tech",
-    title: "Karam",
-    subtitle: "AI Community Assistance & Volunteer Platform",
-    event: "Applied AI Mobile App",
-    short: "AI-driven community assistance and volunteer coordination mobile app built with Flutter and Firebase for real-time messaging and rapid aid matching.",
-    stack: ["Flutter", "Firebase", "Firestore", "AI/ML"],
-    github: "https://github.com/Varshan-M",
-    highlights: [
-      "Built an AI-driven community assistance and volunteer coordination mobile application using Flutter.",
-      "Integrated Firebase to architect a robust backend, enabling reliable, real-time messaging and seamless communication between volunteers and those in need."
-    ]
-  },
-  {
-    id: "07",
-    earth: "EARTH-07",
     category: "Tourism & Safety UX",
-    title: "Tourist Safety",
+    title: "TOURIST SAFETY",
     subtitle: "Smart Tourist Safety & Incident Response System",
     event: "Smart India Hackathon (SIH) 2025",
     short: "Cross-platform Flutter emergency response app with minimal, high-clarity UI/UX built for rapid action during high-stress travel incidents.",
@@ -113,18 +96,20 @@ window.PORTFOLIO_PROJECTS = [
     ]
   },
   {
-    id: "08",
-    earth: "EARTH-08",
-    category: "Full-Stack Web Ops",
-    title: "Chef Interface",
-    subtitle: "Restaurant Kitchen Management & Food Waste Logger",
-    event: "PRASIDHI_2K25 National Hackathon",
-    short: "Responsive kitchen operations dashboard for real-time order tracking, menu updates, and sustainable food-waste logging.",
-    stack: ["PHP", "JavaScript", "MySQL", "Tailwind CSS"],
+    id: "07",
+    earth: "EARTH-07",
+    category: "Web3 & Microservices",
+    title: "BLOCKCHAIN VOTING",
+    subtitle: "Containerized Decentralized Voting & Explorer",
+    event: "Deep Tech Engineering",
+    short: "Multi-tier microservices voting system orchestrated via Docker Compose with React, Node.js, Solidity smart contracts, Ethers.js, and a custom Blockchain Explorer.",
+    stack: ["Docker", "Solidity", "Node.js", "React", "Ethers.js", "Ganache"],
     github: "https://github.com/Varshan-M",
     highlights: [
-      "Developed a responsive web application to streamline restaurant kitchen operations, facilitate real-time order tracking, and sustainably log food waste.",
-      "Designed a dynamic management dashboard integrating a MySQL database to handle menu modifications and ensure seamless kitchen operations."
+      "Architected a multi-tier microservices environment utilizing Docker Compose to orchestrate a React frontend, a Node.js API, and a private Ethereum node.",
+      "Engineered an immutable ledger integrating Ethers.js to sign and broadcast transactions in real-time, generating unique, verifiable hashes for every vote.",
+      "Developed a custom Blockchain Explorer to monitor ledger activity and display real-time block confirmations with precise timestamps.",
+      "Streamlined the development lifecycle with single-command full-stack deployment."
     ]
   }
 ];
