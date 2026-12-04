@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Chakra+Petch:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=16" />
 </head>
 <body>
   <aside class="rail" aria-label="Social links">
@@ -51,20 +51,25 @@
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="about-split">
+    <section class="page-hero about-hero">
+      <div class="hero-bg"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-dots halftone"></div>
+      <div class="hero-scan"></div>
+
+      <div class="about-split" style="position:relative; z-index:4;">
         <div class="about-copy">
-          <div class="eyebrow">ISSUE #01 · ORIGIN STORY</div>
+          <div class="eyebrow">ISSUE #01 · ORIGIN STORY · EARTH-2006</div>
           <h1 class="h2-big misprint" data-text="VARSHAN M">VARSHAN M</h1>
-          <p style="margin-top:18px;">
+          <p style="margin-top:18px; color:#f7ecff;">
             <span class="about-lead">Aspiring Machine Learning Engineer</span> based in Thanjavur &amp; Tiruchirappalli,
             currently pursuing a <strong>B.Tech in Artificial Intelligence &amp; Data Science (2024 – 2028)</strong> at
             Saranathan College of Engineering.
           </p>
-          <p style="color:var(--muted);">
-            Hands-on experience across Artificial Intelligence, Machine Learning, Data Science, and intelligent
-            application development. Completed two ML internships in 2026 (<strong>FlyRank AI</strong> and
-            <strong>CodSoft</strong>), delivering 29 practical assignments and a capstone project alongside
+          <p style="color:#e6dcf7;">
+            Hands-on experience across ML, LLM, Agentic AI, Blockchain, GenAI, Computer Vision, and Robotics.
+            Completed two ML internships in 2026 (<a href="https://www.linkedin.com/company/flyrank/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);"><strong>FlyRank AI</strong></a> and
+            <a href="https://www.linkedin.com/company/codsoft/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);"><strong>CodSoft</strong></a>), delivering 29 practical assignments and a capstone project alongside
             multi-domain hackathons in finance, smart-city infrastructure, sustainability, tourism safety, and Web3.
           </p>
           <blockquote class="about-tagline">
@@ -81,13 +86,10 @@
         <div>
           <div class="about-portrait hero-frame">
             <img src="assets/images/hero-me-suit.jpg" alt="Varshan M" />
-            <img class="rgb c" src="assets/images/hero-me-suit.jpg" alt="" aria-hidden="true" />
-            <img class="rgb m" src="assets/images/hero-me-suit.jpg" alt="" aria-hidden="true" />
             <div class="portrait-ht halftone" aria-hidden="true"></div>
           </div>
-          <div style="margin-top:16px; display:flex; justify-content:space-between; align-items:center;">
+          <div style="margin-top:16px; display:flex; justify-content:flex-start; align-items:center;">
             <span class="caption">EARTH-2006 · ML ENGINEER</span>
-            <span style="font-family:var(--mono); font-size:11px; color:var(--muted);">TA · EN · HI · JA</span>
           </div>
         </div>
       </div>
@@ -98,7 +100,7 @@
       <div class="sec-head">
         <div>
           <div class="eyebrow">CHRONOLOGY</div>
-          <h2 class="h2-big">EXPERIENCE &amp; EDUCATION</h2>
+          <h2 class="h2-big misprint" data-text="EXPERIENCE &amp; EDUCATION">EXPERIENCE &amp; EDUCATION</h2>
         </div>
       </div>
 
@@ -106,10 +108,10 @@
         <div class="tl-row">
           <div class="tl-num">01</div>
           <div>
-            <h4>FlyRank AI (FlyRank Corp.)</h4>
+            <h4><a href="https://www.linkedin.com/company/flyrank/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">FlyRank AI</a> (FlyRank Corp.)</h4>
             <div class="tl-meta">ML ENGINEERING INTERN · JUL 2026 – SEP 2026</div>
           </div>
-          <p style="color:var(--muted); margin:0;">
+          <p style="color:#e6dcf7; margin:0;">
             Completed 29 practical assignments in data wrangling, embeddings, clustering, and intent modeling.
             Delivered the “Google Search Ranking &amp; Discoverability Capstone,” qualified in AI Fluency &amp; ML tracks,
             completed 1 verified Anthropic Academy course, and received a CEO recommendation letter.
@@ -119,12 +121,14 @@
         <div class="tl-row">
           <div class="tl-num">02</div>
           <div>
-            <h4>CodSoft</h4>
+            <h4><a href="https://www.linkedin.com/company/codsoft/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">CodSoft</a></h4>
             <div class="tl-meta">MACHINE LEARNING INTERN (VIRTUAL) · JUN 2026 – JUL 2026</div>
           </div>
-          <p style="color:var(--muted); margin:0;">
-            Selected for CodSoft’s one-month virtual Machine Learning internship (20 June – 20 July 2026),
-            focused on hands-on predictive modeling and applied ML project work.
+          <p style="color:#e6dcf7; margin:0;">
+            Completed a Machine Learning internship at CodSoft developing and evaluating models using supervised learning,
+            deep learning, and NLP: Movie Genre Classification (Multinomial Naïve Bayes), Credit Card Fraud Detection
+            (Logistic Regression), Customer Churn Prediction (Random Forest), Spam SMS Detection (Multinomial Naïve Bayes),
+            and Handwritten Text Generation (RNNs).
           </p>
         </div>
 
@@ -134,9 +138,9 @@
             <h4>Saranathan College of Engineering</h4>
             <div class="tl-meta">B.TECH IN AI &amp; DATA SCIENCE · 2024 – 2028</div>
           </div>
-          <p style="color:var(--muted); margin:0;">
-            Core coursework in Machine Learning, Data Structures &amp; Algorithms, Database Management (SQL),
-            OOP (Java, Python, C), Blockchain Fundamentals, Quantum Computing, Flutter, and Docker.
+          <p style="color:#e6dcf7; margin:0;">
+            Building strong foundations in Machine Learning, LLM, Agentic AI, Blockchain, GenAI,
+            Computer Vision, Robotics, Quantum Computing, Flutter, and Docker.
           </p>
         </div>
       </div>
@@ -216,7 +220,7 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=3"></script>
+  <script src="js/data.js?v=4"></script>
   <script src="js/main.js?v=3"></script>
 </body>
 </html>

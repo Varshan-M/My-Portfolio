@@ -431,6 +431,8 @@ img {
 /* Comic Caption */
 .caption {
   display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 6px;
   background: var(--yellow);
   color: var(--ink);
   font-family: var(--mono);
@@ -885,8 +887,9 @@ img {
 
 /* Multiverse Project Cards */
 .uni-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 28px;
 }
 
@@ -894,6 +897,8 @@ img {
   --c1: var(--red);
   --c2: var(--cyan);
   position: relative;
+  flex: 1 1 280px;
+  max-width: 340px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1063,6 +1068,12 @@ img {
   gap: 20px;
 }
 
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
 .panel {
   position: relative;
   padding: 26px;
@@ -1071,8 +1082,15 @@ img {
   box-shadow: 8px 8px 0 var(--red);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 14px;
+}
+
+.panel-center {
+  grid-column: 1 / -1;
+  max-width: 780px;
+  width: 100%;
+  justify-self: center;
 }
 
 .panel.p2 {
@@ -1224,11 +1242,27 @@ img {
   padding: clamp(48px, 6vw, 84px) var(--gutter) 32px;
 }
 
+.about-hero {
+  position: relative;
+  margin-top: 0;
+  padding: 110px var(--gutter) 56px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
 .about-split {
   display: grid;
   grid-template-columns: 1.2fr 0.85fr;
   gap: 44px;
   align-items: start;
+}
+
+.about-copy {
+  background: rgba(7, 3, 15, 0.84);
+  backdrop-filter: blur(12px);
+  border: 2px solid rgba(247, 236, 255, 0.22);
+  box-shadow: 10px 10px 0 var(--red);
+  padding: clamp(22px, 3vw, 34px);
 }
 
 .about-lead {
@@ -1241,7 +1275,8 @@ img {
 
 .about-tagline {
   border-left: 4px solid var(--red);
-  padding-left: 16px;
+  padding: 12px 16px;
+  background: rgba(18, 6, 36, 0.72);
   font-style: italic;
   color: var(--paper);
   margin: 20px 0;
@@ -1259,7 +1294,7 @@ img {
   position: relative;
   aspect-ratio: 4 / 5;
   border: 3px solid var(--paper);
-  box-shadow: 16px 16px 0 var(--red);
+  box-shadow: 16px 16px 0 var(--red), -8px -8px 0 var(--cyan);
   overflow: hidden;
   background: var(--night);
 }
@@ -1273,7 +1308,7 @@ img {
 
 .timeline {
   display: grid;
-  gap: 14px;
+  gap: 18px;
 }
 
 .tl-row {
@@ -1281,16 +1316,25 @@ img {
   grid-template-columns: 110px 1fr 1.3fr;
   gap: 20px;
   align-items: center;
-  padding: 22px 24px;
+  padding: 24px 26px;
   background: var(--night);
-  border: 1px solid var(--line);
-  transition: transform 0.2s, background 0.2s, border-color 0.2s;
+  border: 3px solid var(--paper);
+  box-shadow: 8px 8px 0 var(--red);
+  transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.tl-row:nth-child(even) {
+  box-shadow: 8px 8px 0 var(--cyan);
+}
+
+.tl-row:nth-child(3) {
+  box-shadow: 8px 8px 0 var(--yellow);
 }
 
 .tl-row:hover {
-  transform: translateX(8px);
+  transform: translate(-3px, -3px);
   background: linear-gradient(90deg, rgba(255, 31, 61, 0.16), var(--night));
-  border-color: var(--red);
+  box-shadow: 12px 12px 0 var(--cyan);
 }
 
 .tl-num {
@@ -1317,14 +1361,27 @@ img {
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 16px;
+  gap: 20px;
 }
 
 .cert-card {
-  padding: 18px 20px;
+  padding: 20px 22px;
   background: var(--night);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--cyan);
+  border: 2px solid var(--paper);
+  box-shadow: 6px 6px 0 var(--cyan);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cert-card:nth-child(even) {
+  box-shadow: 6px 6px 0 var(--red);
+}
+
+.cert-card:nth-child(3n) {
+  box-shadow: 6px 6px 0 var(--yellow);
+}
+
+.cert-card:hover {
+  transform: translate(-2px, -3px);
 }
 
 .cert-card h4 {
@@ -1545,6 +1602,7 @@ img {
     display: none;
   }
   .origin-grid,
+  .hobby-grid,
   .about-split,
   .contact-wrap {
     grid-template-columns: 1fr;
