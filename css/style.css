@@ -302,6 +302,21 @@ img {
   color: var(--ink);
 }
 
+.btn-white {
+  background: var(--paper);
+  color: var(--ink);
+  filter: drop-shadow(5px 5px 0 var(--red));
+}
+
+.btn-white::after {
+  background: var(--red);
+}
+
+.btn-white:hover {
+  color: var(--paper);
+  filter: drop-shadow(6px 6px 0 var(--cyan));
+}
+
 /* Fixed Left Social Rail */
 .rail {
   position: fixed;
